@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>המדריך המלא לקפריסין 🇨🇾 | ההמלצות האישיות של שחר</title>
+  <meta name="description" content="המדריך המלא לקפריסין — ההמלצות האישיות של שחר לחופשת קיץ מושלמת של בטן-גב, ים, בריכה ורוגע במרחק טיסה של שעה בלבד." />
+
+  <!-- Google Fonts: Heebo & Assistant -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Leaflet Interactive Map CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+
+  <!-- GoatCounter Analytics -->
+  <script data-goatcounter="https://shahartravel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+  <style>
+    :root {
+      --bg-page: #FAF8F5;
+      --card-bg: #FFFFFF;
+      --soft-card: #F3F8FC;
+      --sand-card: #FDF9F3;
+      --aegean-blue: #0F4C81;
+      --aegean-blue-light: #1864A6;
+      --aegean-blue-soft: #E5F0FA;
+      --terracotta: #D96B43;
+      --terracotta-soft: #FCECE6;
+      --navy-ink: #12283C;
+      --muted-ink: #52687A;
+      --gold-badge-bg: #FEF3C7;
+      --gold-badge-ink: #92400E;
+      --border-color: #E2E8EE;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: hidden;
+      font-family: 'Heebo', 'Assistant', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--navy-ink);
+      line-height: 1.6;
+      padding-bottom: 44px;
+    }
+
+    .wrap {
+      max-width: 580px;
+      margin: 0 auto;
+      padding: 18px 14px 36px;
+    }
+
+    /* Top Minimal Header Bar */
+    .top-brand-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--muted-ink);
+    }
+
+    .top-brand-pill {
+      background: var(--aegean-blue-soft);
+      color: var(--aegean-blue);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.78rem;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 28px;
+      padding: 28px 20px 22px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(15, 76, 129, 0.06);
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    /* Circular Hero Photo */
+    .hero-avatar {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--aegean-blue), var(--terracotta));
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 10px 24px rgba(15, 76, 129, 0.2);
+    }
+
+    .hero-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 50%;
+      border: 3px solid #FFFFFF;
+      display: block;
+    }
+
+    .personal-subtitle-pill {
+      display: inline-block;
+      background: var(--aegean-blue-soft);
+      color: var(--aegean-blue);
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 5px 15px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hero-title {
+      font-size: 1.72rem;
+      font-weight: 800;
+      color: var(--navy-ink);
+      margin-bottom: 10px;
+      line-height: 1.22;
+    }
+
+    /* Concise 2-Line Intro */
+    .hero-intro {
+      font-size: 0.96rem;
+      color: var(--muted-ink);
+      max-width: 470px;
+      margin: 0 auto 16px;
+      line-height: 1.6;
+    }
+
+    .hero-intro strong {
+      color: var(--aegean-blue);
+      font-weight: 800;
+    }
+
+    /* Price Highlight Banner */
+    .price-bomb-banner {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--gold-badge-bg);
+      color: var(--gold-badge-ink);
+      border: 1px solid #FDE68A;
+      font-size: 0.88rem;
+      font-weight: 800;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    /* Top Fixed 2-Button CTA Block - 100% Native Pure <a> Tags */
+    .dual-cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .hero-deals-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: linear-gradient(135deg, var(--aegean-blue) 0%, var(--aegean-blue-light) 100%);
+      color: #FFFFFF !important;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.05rem;
+      padding: 15px 18px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(15, 76, 129, 0.25);
+      cursor: pointer;
+      position: relative;
+      z-index: 10;
+      pointer-events: auto;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .hero-deals-btn:hover {
+      filter: brightness(1.05);
+    }
+
+    .hero-deals-btn:active {
+      transform: scale(0.99);
+      filter: brightness(0.96);
+    }
+
+    .whatsapp-deals-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: linear-gradient(135deg, #16A34A 0%, #15803D 100%);
+      color: #FFFFFF !important;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.96rem;
+      padding: 13px 16px;
+      border-radius: 16px;
+      box-shadow: 0 7px 18px rgba(22, 163, 74, 0.22);
+      cursor: pointer;
+      position: relative;
+      z-index: 10;
+      pointer-events: auto;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .whatsapp-deals-btn:hover {
+      filter: brightness(1.05);
+    }
+
+    .whatsapp-deals-btn:active {
+      transform: scale(0.99);
+      filter: brightness(0.96);
+    }
+
+    /* Subtle Copy Deals Link Fallback for In-App Sandboxed Browsers */
+    .copy-deals-row {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 16px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .copy-deals-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--soft-card);
+      border: 1px solid var(--border-color);
+      color: var(--muted-ink);
+      font-family: 'Heebo', 'Assistant', sans-serif;
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .copy-deals-pill:hover,
+    .copy-deals-pill:active {
+      background: var(--aegean-blue-soft);
+      border-color: var(--aegean-blue);
+      color: var(--aegean-blue);
+    }
+
+    /* 3-Photo Scenic Gallery Grid */
+    .scenic-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+    }
+
+    .scenic-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 118px;
+      border: 1px solid var(--border-color);
+      background: #D8E8EE;
+    }
+
+    .scenic-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .scenic-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .scenic-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 18px 6px 7px;
+      background: linear-gradient(to top, rgba(18, 40, 60, 0.85), transparent);
+      color: #FFFFFF;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    /* 6 Clean Interactive Navigation Pills */
+    .quick-nav-bar {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      padding: 4px 2px 16px;
+    }
+
+    .q-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      color: var(--navy-ink);
+      font-family: 'Heebo', 'Assistant', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.14s ease;
+    }
+
+    .q-pill:active { transform: scale(0.97); }
+
+    .q-pill.active {
+      background: var(--aegean-blue);
+      border-color: var(--aegean-blue);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(15, 76, 129, 0.24);
+    }
+
+    /* Content Panel Card */
+    .sec-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 20px 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(18, 40, 60, 0.035);
+      animation: panelSlideIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes panelSlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    #map-section {
+      animation: none !important;
+      transform: none !important;
+    }
+
+    .sec-heading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--navy-ink);
+      margin-bottom: 4px;
+    }
+
+    .sec-caption {
+      font-size: 0.85rem;
+      color: var(--muted-ink);
+      margin-bottom: 15px;
+    }
+
+    .spot-card {
+      background: var(--soft-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 15px 14px;
+      margin-bottom: 12px;
+    }
+
+    .spot-card:last-child { margin-bottom: 0; }
+
+    .spot-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .spot-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--navy-ink);
+      line-height: 1.35;
+    }
+
+    .tag-pill {
+      flex: 0 0 auto;
+      background: var(--aegean-blue-soft);
+      color: var(--aegean-blue);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .tag-gold {
+      background: var(--gold-badge-bg);
+      color: var(--gold-badge-ink);
+    }
+
+    .tag-coral {
+      background: var(--terracotta-soft);
+      color: #A8442A;
+    }
+
+    .spot-text {
+      font-size: 0.89rem;
+      color: var(--muted-ink);
+      margin-bottom: 11px;
+    }
+
+    .spot-text:last-child { margin-bottom: 0; }
+
+    .personal-quote {
+      background: var(--card-bg);
+      border-right: 3.5px solid var(--terracotta);
+      border-radius: 11px;
+      padding: 10px 12px;
+      margin-bottom: 11px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--navy-ink);
+      line-height: 1.6;
+    }
+
+    .spot-btns {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .action-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      color: var(--navy-ink);
+      font-family: 'Heebo', 'Assistant', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .action-pill-btn:active {
+      background: var(--aegean-blue-soft);
+    }
+
+    /* Interactive Leaflet Map */
+    #cyprus-map {
+      width: 100%;
+      height: 360px;
+      min-height: 360px;
+      display: block;
+      border-radius: 18px;
+      border: 1px solid var(--border-color);
+      background: #D7E9F0;
+      z-index: 1;
+      position: relative;
+      overflow: hidden;
+      direction: ltr;
+    }
+
+    #cyprus-map.leaflet-container,
+    #cyprus-map .leaflet-pane,
+    #cyprus-map .leaflet-tile-container {
+      direction: ltr;
+    }
+
+    #cyprus-map .leaflet-popup-content-wrapper,
+    #cyprus-map .leaflet-popup-content {
+      direction: rtl;
+      text-align: right;
+      font-family: 'Heebo', 'Assistant', sans-serif;
+    }
+
+    .map-cat-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .map-cat-btn {
+      background: var(--soft-card);
+      border: 1px solid var(--border-color);
+      color: var(--navy-ink);
+      font-family: 'Heebo', 'Assistant', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .map-cat-btn.active {
+      background: var(--aegean-blue);
+      border-color: var(--aegean-blue);
+      color: #FFFFFF;
+    }
+
+    .map-quick-list {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .map-spot-chip {
+      background: var(--soft-card);
+      border: 1px solid var(--border-color);
+      color: var(--navy-ink);
+      font-family: 'Heebo', 'Assistant', sans-serif;
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .map-spot-chip:hover,
+    .map-spot-chip:active {
+      background: var(--aegean-blue-soft);
+      border-color: var(--aegean-blue);
+    }
+
+    .map-footer-bar {
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.81rem;
+      color: var(--muted-ink);
+    }
+
+    .pin-dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg);
+      background: var(--aegean-blue);
+      border: 2.5px solid #FFFFFF;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Insurance & LAYA Buttons */
+    .insure-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--aegean-blue);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.94rem;
+      padding: 13px 16px;
+      border-radius: 14px;
+      margin-top: 10px;
+      box-shadow: 0 6px 14px rgba(15, 76, 129, 0.2);
+      cursor: pointer;
+      position: relative;
+      z-index: 10;
+    }
+
+    .laya-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--navy-ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.94rem;
+      padding: 13px 16px;
+      border-radius: 14px;
+      box-shadow: 0 6px 14px rgba(18, 40, 60, 0.16);
+      cursor: pointer;
+      position: relative;
+      z-index: 10;
+    }
+
+    .laya-highlight-box {
+      background: linear-gradient(135deg, #FFFFFF 0%, #E5F0FA 100%);
+      border: 1.5px solid var(--aegean-blue);
+      border-radius: 18px;
+      padding: 15px 14px;
+      margin-top: 14px;
+    }
+
+    .laya-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .laya-box-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--navy-ink);
+    }
+
+    .laya-box-desc {
+      font-size: 0.87rem;
+      color: var(--muted-ink);
+      margin-bottom: 11px;
+      line-height: 1.5;
+    }
+
+    .coupon-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--card-bg);
+      border: 1.5px dashed var(--aegean-blue);
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+    }
+
+    .coupon-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .coupon-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted-ink);
+    }
+
+    .coupon-code-text {
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--aegean-blue);
+      direction: ltr;
+      text-align: right;
+    }
+
+    .copy-coupon-btn {
+      background: var(--aegean-blue);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 11px;
+      padding: 9px 13px;
+      font-family: 'Heebo', 'Assistant', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .coupon-feedback {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--aegean-blue);
+      margin-bottom: 8px;
+      min-height: 18px;
+    }
+
+    /* Bottom Fixed Section with 4-Square Social & Deals Grid */
+    .bottom-social-section {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 22px 16px;
+      text-align: center;
+      margin-top: 8px;
+      box-shadow: 0 8px 24px rgba(18, 40, 60, 0.045);
+      position: relative;
+      z-index: 10;
+    }
+
+    .bottom-social-title {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--navy-ink);
+      margin-bottom: 4px;
+    }
+
+    .bottom-social-sub {
+      font-size: 0.83rem;
+      color: var(--muted-ink);
+      margin-bottom: 14px;
+    }
+
+    .four-squares-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      position: relative;
+      z-index: 10;
+    }
+
+    @media (min-width: 520px) {
+      .four-squares-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .square-link-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--sand-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 16px 10px;
+      text-decoration: none;
+      color: var(--navy-ink);
+      cursor: pointer;
+      position: relative;
+      z-index: 10;
+      pointer-events: auto;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .square-link-card:hover {
+      border-color: var(--aegean-blue);
+      box-shadow: 0 6px 16px rgba(15, 76, 129, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .square-link-card:active {
+      transform: scale(0.98);
+    }
+
+    .sq-icon-wrap {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+    }
+
+    .sq-deals { background: var(--aegean-blue-soft); color: var(--aegean-blue); }
+    .sq-wa { background: #DCFCE7; color: #15803D; }
+    .sq-ig { background: #FCE7F3; color: #BE185D; }
+    .sq-tt { background: #E2E8F0; color: #0F172A; }
+
+    .sq-title {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--navy-ink);
+      line-height: 1.25;
+    }
+
+    .sq-handle {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--muted-ink);
+      direction: ltr;
+    }
+
+    /* Clean Floating Toast */
+    .toast-banner {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy-ink);
+      color: #FFFFFF;
+      font-size: 0.86rem;
+      font-weight: 800;
+      padding: 10px 20px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(18, 40, 60, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 9999;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .toast-banner.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden-view { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+    <div class="top-brand-bar">
+      <span>שחר אליהו • קפריסין 🇨🇾</span>
+      <span class="top-brand-pill">טיסה של שעה • בטן-גב, ים ובריכה ✈️</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-card" id="top">
+      <div class="hero-avatar">
+        <img
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=85"
+          alt="חוף וים טורקיז בקפריסין"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=85';"
+        />
+      </div>
+
+      <span class="personal-subtitle-pill">טיסה של שעה • בטן-גב, ים ובריכה ☀️</span>
+      <h1 class="hero-title">המדריך המלא לקפריסין 🇨🇾</h1>
+      <p class="hero-intro">
+        חופשת קיץ מושלמת של בטן-גב, ים, בריכה ורוגע במרחק טיסה של שעה בלבד.<br/>
+        אני אישית <strong>סגרתי שם טיסה ומלון ל-5 ימים ב-550 ש״ח בלבד</strong> — והנה כל ההמלצות שלי לחופשה מושלמת.
+      </p>
+
+      <div class="price-bomb-banner">🔥 יש מחירים פצצה לקפריסין!</div>
+
+      <!-- Top Fixed 2-Button CTA Block (100% Native Pure <a> Tags) -->
+      <div class="dual-cta-stack">
+        <a href="https://www.holidayfinder.co.il/?affiliateId=%D7%A9%D7%904262#adults=2&babies=0&budget=100,3000&children=0&destinations=40,32,48,47,24&destinationsGroups=29&duration=1800&fromwhere=TLV&order=1&rooms=1&sort=price&type=month"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="hero-deals-btn">
+           <span>לדילים לקפריסין לחצו ✈️</span>
+        </a>
+
+        <a href="https://whatsapp.com/channel/0029Vb8HLoX2phHEcLW3P30M"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="whatsapp-deals-btn">
+           <span>לקבוצת הדילים שלי בווטסאפ לעוד דילים חמים 💬</span>
+        </a>
+      </div>
+
+      <!-- Subtle Copy Deals Link Fallback for In-App Restricted Browsers -->
+      <div class="copy-deals-row">
+        <button type="button" class="copy-deals-pill" onclick="copyDealsUrl()">
+          <span>📋</span>
+          <span>העתק קישור לדילים</span>
+        </button>
+      </div>
+
+      <!-- 3-Photo Scenic Gallery Grid -->
+      <div class="scenic-strip" aria-label="תמונות נוף של טיילת לימסול, איה נאפה ולרנקה">
+        <div class="scenic-card">
+          <img
+            src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=600&q=85"
+            alt="טיילת לימסול לאורך הים עם דקלים ושביל הליכה"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=85';"
+          />
+          <div class="scenic-caption">טיילת לימסול</div>
+        </div>
+        <div class="scenic-card">
+          <img
+            src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=600&q=85"
+            alt="חופי איה נאפה"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=85';"
+          />
+          <div class="scenic-caption">איה נאפה</div>
+        </div>
+        <div class="scenic-card">
+          <img
+            src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=600&q=85"
+            alt="חופי לרנקה"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=85';"
+          />
+          <div class="scenic-caption">לרנקה</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Clean Interactive Navigation Pills -->
+    <div class="quick-nav-bar" id="main-pills">
+      <button type="button" class="q-pill active" data-target="itinerary-section" onclick="switchView('itinerary-section', this)"><span>📅</span><span>מסלול 4–5 ימים</span></button>
+      <button type="button" class="q-pill" data-target="beaches-section" onclick="switchView('beaches-section', this)"><span>🏖️</span><span>חופים ותצפיות</span></button>
+      <button type="button" class="q-pill" data-target="food-shop-section" onclick="switchView('food-shop-section', this)"><span>🍽️</span><span>אוכל, שופינג ושייט</span></button>
+      <button type="button" class="q-pill" data-target="kosher-section" onclick="switchView('kosher-section', this)"><span>✡️</span><span>כשרות  kosher</span></button>
+      <button type="button" class="q-pill" data-target="transport-section" onclick="switchView('transport-section', this)"><span>🚕</span><span>התניידות, ביטוח ו-LAYA</span></button>
+      <button type="button" class="q-pill" data-target="map-section" onclick="switchView('map-section', this)"><span>📍</span><span>מפה אינטראקטיבית</span></button>
+    </div>
+
+    <!-- Tab 1: מסלול 4–5 ימים -->
+    <section class="sec-card view-panel" id="itinerary-section">
+      <h2 class="sec-heading"><span>מסלול 4–5 ימים</span><span>🌴</span></h2>
+      <p class="sec-caption">חופשת בטן-גב גמישה — בסיס אחד עם טיול יום קליל או שילוב של שני יעדים</p>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">טיפ חשוב: לא להישאר רק בלרנקה 💡</div>
+          <span class="tag-pill tag-gold">חובה לדעת</span>
+        </div>
+        <p class="spot-text">אם תהיו <strong>רק בלרנקה</strong> לכל החופשה עלול להיות קצת משעמם — לכן כדאי לשלב <strong>לרנקה + לימסול</strong> או <strong>לרנקה + איה נאפה</strong>, או לישון כל התקופה בעיר אחת (לימסול או לרנקה) ולצאת ליום טיול בלי לארוז מזוודות:</p>
+        <div class="personal-quote">
+          ✨ <strong>אפשרות 1:</strong> לישון בלימסול ולצאת ליום טיול ללרנקה (או לפצל ביניהן).<br/>
+          ✨ <strong>אפשרות 2:</strong> לישון בלרנקה ולצאת ליום טיול לאיה נאפה (או לפצל ביניהן).
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">יום 1 — נחיתה, בריכה וים 🏊‍♀️☀️</div>
+          <span class="tag-pill">יום 1</span>
+        </div>
+        <p class="spot-text">טיסה של שעה בלבד, נחים בבריכה במלון, יורדים לחוף הים ובערב יוצאים לדרינק וארוחה רגועה מול השקיעה.</p>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">יום 2 — טיילת לימסול, שייט, סושי ובר על החוף ⛵🍣</div>
+          <span class="tag-pill">יום 2</span>
+        </div>
+        <p class="spot-text">בוקר של ים ובריכה, הליכה בטיילת היפה של לימסול + שייט מהמרינה, סושי מול הנוף ב-<strong>Pier One</strong> ובערב שירים ואווירה ב-<strong>Columbia Beach</strong>.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6746, 33.0442, 'טיילת לימסול ושייט')"><span>📍</span><span>הצג במפה</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">יום 3 — טיול יום לאיה נאפה: ניסי ביץ', קייפ גרקו וקינג דיוויד 🏝️</div>
+          <span class="tag-pill">יום 3</span>
+        </div>
+        <p class="spot-text">בטן-גב ב<strong>ניסי ביץ' (Nissi Beach)</strong>, תצפית יפה ב<strong>קייפ גרקו</strong>, קפה ב-<strong>Alia Cafe</strong> וארוחה בשרית כשרה וטעימה במסעדת <strong>קינג דיוויד (King David)</strong>.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9896, 33.9708, 'ניסי ביץ׳ (Nissi Beach)')"><span>📍</span><span>הצג במפה</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">ימים 4–5 — שופינג בקניון, חוף מקנזי ופיצה לסיום 🛍️🍕</div>
+          <span class="tag-pill">ימים 4–5</span>
+        </div>
+        <p class="spot-text">בטיול יום ללרנקה: קניות ב<strong>קניון מטרופוליס בלרנקה (Metropolis Mall)</strong> ורביצה ב<strong>חוף מקנזי</strong> — או שופינג ברחוב החמוד בלימסול ופיצה חמה ב-<strong>Mo' Pizza</strong> לפני הטיסה חזרה.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9189, 33.5975, 'קניון מטרופוליס בלרנקה (Metropolis Mall)')"><span>📍</span><span>הצג במפה</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 2: חופים ותצפיות -->
+    <section class="sec-card view-panel hidden-view" id="beaches-section">
+      <h2 class="sec-heading"><span>חופים ותצפיות</span><span>🏖️</span></h2>
+      <p class="sec-caption">החופים הכי יפים לבטן-גב ונקודות התצפית המרשימות באי</p>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">ניסי ביץ' (Nissi Beach) — איה נאפה 🏝️</div>
+          <span class="tag-pill tag-gold">חוף חובה</span>
+        </div>
+        <p class="spot-text">חול לבן ורך, מים צלולים בצבע טורקיז ואווירת קיץ מושלמת.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9896, 33.9708, 'ניסי ביץ׳ (Nissi Beach)')"><span>📍</span><span>הצג במפה</span></button>
+          <a class="action-pill-btn" href="https://www.google.com/maps/search/?api=1&query=Nissi+Beach+Ayia+Napa+Cyprus" target="_blank" rel="noopener noreferrer"><span>🧭</span><span>Google Maps</span></a>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">מקרוניסוס (Makronissos) ופיג טרי ביי (Fig Tree Bay) 🌊</div>
+          <span class="tag-pill">איה נאפה ופרוטאראס</span>
+        </div>
+        <p class="spot-text">מפרצים שקטים וצלולים באזור איה נאפה ופרוטאראס לבטן-גב רגוע.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9825, 33.9522, 'חוף מקרוניסוס (Makronissos)')"><span>📍</span><span>מקרוניסוס</span></button>
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(35.0124, 34.0586, 'פיג טרי ביי (Fig Tree Bay)')"><span>📍</span><span>פיג טרי ביי</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">חוף מקנזי (Mackenzie Beach) — לרנקה 🌴</div>
+          <span class="tag-pill">לרנקה</span>
+        </div>
+        <p class="spot-text">רצועת חול נעימה עם בתי קפה על הים ומטוסים שנוחתים ממש מעל המים (לצד טיילת פיניקודס).</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.8927, 33.6375, 'חוף מקנזי (Mackenzie Beach) — לרנקה')"><span>📍</span><span>חוף מקנזי</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">חופי לימסול: Lady's Mile ו-Governor's Beach ☀️</div>
+          <span class="tag-pill">לימסול</span>
+        </div>
+        <p class="spot-text">חופים רגועים ליד לימסול עם מיטות שיזוף ומים צלולים.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6225, 33.0114, 'חוף Lady׳s Mile — לימסול')"><span>📍</span><span>Lady's Mile</span></button>
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.7118, 33.2794, 'Governor׳s Beach — לימסול')"><span>📍</span><span>Governor's Beach</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">תצפיות יפות: קייפ גרקו וסלע אפרודיטה 📸🌅</div>
+          <span class="tag-pill tag-coral">תצפיות חובה</span>
+        </div>
+        <p class="spot-text">
+          • <strong>קייפ גרקו וגשר האוהבים (Cape Greco & Love Bridge):</strong> מצוקים מעל מים בצבע טורקיז ליד איה נאפה.<br/>
+          • <strong>סלע אפרודיטה (Petra tou Romiou):</strong> תצפית מפורסמת וציורית על הים מערבית ללימסול.
+        </p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9628, 34.0825, 'קייפ גרקו וגשר האוהבים (Cape Greco)')"><span>📍</span><span>קייפ גרקו</span></button>
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6641, 32.6272, 'סלע אפרודיטה (Petra tou Romiou)')"><span>📍</span><span>סלע אפרודיטה</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: אוכל, שופינג ושייט -->
+    <section class="sec-card view-panel hidden-view" id="food-shop-section">
+      <h2 class="sec-heading"><span>אוכל, שופינג ושייט</span><span>🍽️</span></h2>
+      <p class="sec-caption">המסעדות ובתי הקפה שאהבתי, קניונים שווים ושייט בטיילת בלימסול</p>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">Pier One — סושי עם נוף מושלם בטיילת בלימסול 🍣🌊</div>
+          <span class="tag-pill">לימסול</span>
+        </div>
+        <p class="spot-text">מסעדת סושי ואוכל מעולה עם נוף מושלם ממש על הטיילת בלימסול.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6708, 33.0434, 'Pier One — טיילת לימסול')"><span>📍</span><span>הצג במפה</span></button>
+          <a class="action-pill-btn" href="https://www.google.com/maps/search/?api=1&query=Pier+One+Cafe+RestoBar+Limassol+Cyprus" target="_blank" rel="noopener noreferrer"><span>🧭</span><span>Google Maps</span></a>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">Columbia Beach — בר על החוף עם שירים וסושי 🎶🍹</div>
+          <span class="tag-pill">לימסול</span>
+        </div>
+        <p class="spot-text">בר-מסעדה על החוף בלימסול עם מוזיקה טובה ושירים, אוכל סבבה וסושי.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6917, 33.0811, 'Columbia Beach — לימסול')"><span>📍</span><span>הצג במפה</span></button>
+          <a class="action-pill-btn" href="https://www.google.com/maps/search/?api=1&query=Columbia+Beach+Limassol+Cyprus" target="_blank" rel="noopener noreferrer"><span>🧭</span><span>Google Maps</span></a>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">Mo' Pizza (לימסול) ובית קפה Alia (איה נאפה) 🍕☕</div>
+          <span class="tag-pill">המלצות אישיות</span>
+        </div>
+        <p class="spot-text">
+          • <strong>Mo' Pizza (לימסול):</strong> פיצה טעימה וחמה בלימסול.<br/>
+          • <strong>Alia Cafe (איה נאפה):</strong> בית קפה עליה — בית קפה נעים ומומלץ באיה נאפה.
+        </p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6820, 33.0475, 'Mo׳ Pizza — לימסול')"><span>📍</span><span>Mo' Pizza</span></button>
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9885, 33.9989, 'Alia Cafe — איה נאפה')"><span>📍</span><span>Alia Cafe</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">שופינג: קניון מטרופוליס בלרנקה ורחוב הקניות בלימסול 🛍️</div>
+          <span class="tag-pill tag-coral">שופינג</span>
+        </div>
+        <p class="spot-text">
+          • <strong>קניון מטרופוליס בלרנקה (Metropolis Mall):</strong> קניון גדול וממוזג בלרנקה עם זארה, מנגו, ברשקה, פול אנד בר וספורה.<br/>
+          • <strong>רחוב הקניות החמוד בלימסול (Anexartisias):</strong> רחוב קניות כיפי במרכז לימסול (ובנוסף קניון <strong>My Mall Limassol</strong>).
+        </p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9189, 33.5975, 'קניון מטרופוליס בלרנקה (Metropolis Mall)')"><span>📍</span><span>קניון לרנקה</span></button>
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6775, 33.0448, 'רחוב הקניות Anexartisias — לימסול')"><span>📍</span><span>קניות לימסול</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">שייט בטיילת בלימסול (Limassol Marina) ⛵🌅</div>
+          <span class="tag-pill">לימסול</span>
+        </div>
+        <p class="spot-text">הליכה נעימה לאורך טיילת לימסול ויציאה לשייט קליל ממרינת לימסול מול קו החוף.</p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6746, 33.0442, 'טיילת לימסול ושייט')"><span>📍</span><span>הצג במפה</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 4: כשרות  kosher -->
+    <section class="sec-card view-panel hidden-view" id="kosher-section">
+      <h2 class="sec-heading"><span>כשרות  kosher</span><span>✡️</span></h2>
+      <p class="sec-caption">המסעדה הכשרה שהייתי בה באיה נאפה ועוד מקומות כשרים בלימסול ובלרנקה</p>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">קינג דיוויד (King David) — איה נאפה 🥩✡️</div>
+          <span class="tag-pill tag-gold">הייתי שם • טעים!</span>
+        </div>
+        <p class="spot-text">מסעדה בשרית כשרה באיה נאפה (Tefkrou Anthia 19), ויש להם גם סניף בלימסול.</p>
+        <div class="personal-quote">❤️ הייתי במסעדת קינג דיוויד באיה נאפה ומאוד אהבתי — אוכל טעים ואווירה מעולה!</div>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9912, 33.9965, 'קינג דיוויד (King David) — איה נאפה')"><span>📍</span><span>הצג במפה</span></button>
+          <a class="action-pill-btn" href="https://www.google.com/maps/search/?api=1&query=King+David+Kosher+Restaurant+Ayia+Napa+Cyprus" target="_blank" rel="noopener noreferrer"><span>🧭</span><span>Google Maps</span></a>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">מקומות כשרים בלימסול 🍽️</div>
+          <span class="tag-pill">לימסול</span>
+        </div>
+        <p class="spot-text">
+          • <strong>ASADO Nice to Meat:</strong> מסעדת בשרים כשרה מעולה באזור הנמל הישן.<br/>
+          • <strong>אלנבי כשר (Allenby Kosher):</strong> מסעדה כשרה מוכרת בלימסול.<br/>
+          • <strong>בית חב"ד לימסול ומכולת לימסול כשר (Limassol Kosher):</strong> ארוחות שבת, חלות ומוצרים כשרים למלון.
+        </p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.6738, 33.0439, 'ASADO Nice to Meat — כשר בלימסול')"><span>📍</span><span>ASADO במפה</span></button>
+        </div>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">מקומות כשרים בלרנקה 🍽️</div>
+          <span class="tag-pill">לרנקה</span>
+        </div>
+        <p class="spot-text">
+          • <strong>Mendel's (מנדל'ס):</strong> מסעדה כשרה אהובה במרכז לרנקה.<br/>
+          • <strong>La Casa Kosher ובית חב"ד לרנקה:</strong> ארוחות כשרות, שבת ומוצרים כשרים.
+        </p>
+        <div class="spot-btns">
+          <button type="button" class="action-pill-btn" onclick="openSpotInMapView(34.9145, 33.6352, 'Mendel׳s — כשר בלרנקה')"><span>📍</span><span>Mendel's במפה</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 5: התניידות, ביטוח ו-LAYA -->
+    <section class="sec-card view-panel hidden-view" id="transport-section">
+      <h2 class="sec-heading"><span>התניידות, ביטוח ו-LAYA</span><span>🚕</span></h2>
+      <p class="sec-caption">איך מתניידים בקלות, מזמינים אוכל למלון ומשלמים חכם</p>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">מוניות ונסיעות: אפליקציית Bolt 🚕📱</div>
+          <span class="tag-pill tag-gold">הכי נוח ומשתלם</span>
+        </div>
+        <p class="spot-text">הדרך הכי קלה, שקופה ומשתלמת להתנייד בחופשת ים ובריכה בלי להשכיר רכב ובלי לנהוג בצד שמאל — מזמינים מונית ב-<strong>Bolt</strong> ורואים את המחיר מראש.</p>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">משלוחי אוכל ישירות למלון או לבריכה 🍔🛵</div>
+          <span class="tag-pill">Wolt / Bolt Food / Foody</span>
+        </div>
+        <p class="spot-text">אפשר להזמין אוכל, קינוחים ומצרכים ישר לחדר או לבריכה דרך <strong>Wolt</strong>, <strong>Bolt Food</strong> והאפליקציה המקומית <strong>Foody</strong>.</p>
+      </div>
+
+      <div class="spot-card">
+        <div class="spot-top">
+          <div class="spot-title">השוואת ביטוח נסיעות 🛡️</div>
+          <span class="tag-pill">חיסכון בביטוח</span>
+        </div>
+        <p class="spot-text">משווים מחירים וכיסויים לפני שסוגרים ביטוח נסיעות כדי לחסוך כסף.</p>
+        <a href="https://sensortravel.com/?ref=travel-with-shahar"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="insure-btn">
+           <span>🛡️</span>
+           <span>להשוואת ביטוח נסיעות לחיסכון</span>
+        </a>
+      </div>
+
+      <div class="laya-highlight-box">
+        <div class="laya-header-row">
+          <div class="laya-box-title">💳 כרטיס מט"ח דיגיטלי לאיה (LAYA)</div>
+          <span class="tag-pill">תשלום באירו (€)</span>
+        </div>
+        <p class="laya-box-desc">
+          בקפריסין משלמים באירו (€). <strong>לאיה (LAYA)</strong> הוא כרטיס מט"ח ואפליקציה שמאפשרים לטעון אירו ולשלם בקלות בלי עמלות המרה מיותרות.
+        </p>
+
+        <div class="coupon-box">
+          <div class="coupon-meta">
+            <span class="coupon-label">קוד קופון להטבה:</span>
+            <span class="coupon-code-text" id="laya-coupon-code">FLYSHR</span>
+          </div>
+          <button type="button" class="copy-coupon-btn" id="copy-laya-btn" onclick="copyLayaCoupon()">העתק קוד קופון</button>
+        </div>
+        <div class="coupon-feedback" id="laya-coupon-status" role="status"></div>
+
+        <a href="https://laya.onelink.me/5Liq/stkxgrnc"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="laya-btn">
+           <span>💳</span>
+           <span>לפתיחת כרטיס לאיה (LAYA) וקבלת ההטבה</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Tab 6: מפה אינטראקטיבית -->
+    <section class="sec-card view-panel hidden-view" id="map-section">
+      <h2 class="sec-heading"><span>מפה אינטראקטיבית</span><span>📍</span></h2>
+      <p class="sec-caption">סננו לפי קטגוריה או לחצו על כל נקודה למטה כדי לקפוץ אליה ישירות על המפה</p>
+
+      <div class="map-cat-filters" id="map-cat-filters">
+        <button type="button" class="map-cat-btn active" data-cat="all" onclick="filterMapSpots('all', this)">הכל</button>
+        <button type="button" class="map-cat-btn" data-cat="beach" onclick="filterMapSpots('beach', this)">🏖️ חופים ותצפיות</button>
+        <button type="button" class="map-cat-btn" data-cat="food" onclick="filterMapSpots('food', this)">🍽️ אוכל, שופינג ושייט</button>
+        <button type="button" class="map-cat-btn" data-cat="kosher" onclick="filterMapSpots('kosher', this)">✡️ כשרות</button>
+      </div>
+
+      <div id="cyprus-map" dir="ltr"></div>
+      <div class="map-footer-bar">
+        <span id="map-label-status">מוצגות כל הנקודות המומלצות בקפריסין</span>
+        <a class="action-pill-btn" href="https://www.google.com/maps/search/?api=1&query=Limassol+Larnaca+Ayia+Napa+Cyprus" target="_blank" rel="noopener noreferrer"><span>🧭</span><span>Google Maps</span></a>
+      </div>
+      <div class="map-quick-list" id="map-quick-list" aria-label="בחירה מהירה של נקודה במפה"></div>
+    </section>
+
+    <!-- Bottom Fixed Section: Price Highlight + 4-Square Social & Deals Grid -->
+    <section class="bottom-social-section" aria-label="ערוצים ודילים של שחר">
+      <div class="price-bomb-banner">🔥 יש מחירים פצצה לקפריסין!</div>
+      <h2 class="bottom-social-title">עוד דילים והמלצות שלי ✈️</h2>
+      <p class="bottom-social-sub">לחצו לדילים לקפריסין או הצטרפו לערוצים שלי לעוד דילים חמים</p>
+
+      <div class="four-squares-grid">
+        <a href="https://www.holidayfinder.co.il/?affiliateId=%D7%A9%D7%904262#adults=2&babies=0&budget=100,3000&children=0&destinations=40,32,48,47,24&destinationsGroups=29&duration=1800&fromwhere=TLV&order=1&rooms=1&sort=price&type=month"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="square-link-card">
+          <div class="sq-icon-wrap sq-deals">✈️</div>
+          <div class="sq-title">דילים לקפריסין</div>
+          <div class="sq-handle">מחירים פצצה</div>
+        </a>
+
+        <a href="https://whatsapp.com/channel/0029Vb8HLoX2phHEcLW3P30M"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="square-link-card">
+          <div class="sq-icon-wrap sq-wa">💬</div>
+          <div class="sq-title">קבוצת הדילים בווטסאפ</div>
+          <div class="sq-handle">WhatsApp</div>
+        </a>
+
+        <a href="https://www.instagram.com/shahar_piskarov"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="square-link-card">
+          <div class="sq-icon-wrap sq-ig">📸</div>
+          <div class="sq-title">אינסטגרם</div>
+          <div class="sq-handle">@shahar_piskarov</div>
+        </a>
+
+        <a href="https://www.tiktok.com/@shahar.el"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="square-link-card">
+          <div class="sq-icon-wrap sq-tt">🎵</div>
+          <div class="sq-title">טיקטוק</div>
+          <div class="sq-handle">@shahar.el</div>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite">הקישור הועתק!</div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script>
+    var CYPRUS_DEALS_URL = 'https://www.holidayfinder.co.il/?affiliateId=%D7%A9%D7%904262#adults=2&babies=0&budget=100,3000&children=0&destinations=40,32,48,47,24&destinationsGroups=29&duration=1800&fromwhere=TLV&order=1&rooms=1&sort=price&type=month';
+
+    function trackEvent(path, title) {
+      try {
+        if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+          window.goatcounter.count({ path: path, title: title, event: true });
+        }
+      } catch (e) {}
+    }
+
+    var toastTimer = null;
+    function showToast(msg) {
+      var el = document.getElementById('toast-banner');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        el.classList.remove('show');
+      }, 2400);
+    }
+
+    function copyTextFallback(text) {
+      var copied = false;
+      try {
+        var tempInput = document.createElement('input');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, text.length);
+        copied = document.execCommand('copy');
+        document.body.removeChild(tempInput);
+      } catch (e) {
+        copied = false;
+      }
+      if (!copied && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text).catch(function () {});
+      }
+    }
+
+    function copyDealsUrl() {
+      copyTextFallback(CYPRUS_DEALS_URL);
+      showToast('הקישור הועתק! 📋');
+      trackEvent('copy-cyprus-deals-url', 'העתקת קישור לדילים לקפריסין');
+    }
+
+    var mapSpots = [
+      { name: 'ניסי ביץ׳ (Nissi Beach)', lat: 34.9896, lng: 33.9708, cat: 'beach' },
+      { name: 'חוף מקרוניסוס (Makronissos)', lat: 34.9825, lng: 33.9522, cat: 'beach' },
+      { name: 'פיג טרי ביי (Fig Tree Bay)', lat: 35.0124, lng: 34.0586, cat: 'beach' },
+      { name: 'חוף מקנזי (Mackenzie Beach) — לרנקה', lat: 34.8927, lng: 33.6375, cat: 'beach' },
+      { name: 'חוף Lady׳s Mile — לימסול', lat: 34.6225, lng: 33.0114, cat: 'beach' },
+      { name: 'Governor׳s Beach — לימסול', lat: 34.7118, lng: 33.2794, cat: 'beach' },
+      { name: 'קייפ גרקו וגשר האוהבים (Cape Greco)', lat: 34.9628, lng: 34.0825, cat: 'beach' },
+      { name: 'סלע אפרודיטה (Petra tou Romiou)', lat: 34.6641, lng: 32.6272, cat: 'beach' },
+      { name: 'טיילת לימסול ושייט', lat: 34.6746, lng: 33.0442, cat: 'food' },
+      { name: 'Pier One — טיילת לימסול', lat: 34.6708, lng: 33.0434, cat: 'food' },
+      { name: 'Columbia Beach — לימסול', lat: 34.6917, lng: 33.0811, cat: 'food' },
+      { name: 'Mo׳ Pizza — לימסול', lat: 34.6820, lng: 33.0475, cat: 'food' },
+      { name: 'Alia Cafe — איה נאפה', lat: 34.9885, lng: 33.9989, cat: 'food' },
+      { name: 'קניון מטרופוליס בלרנקה (Metropolis Mall)', lat: 34.9189, lng: 33.5975, cat: 'food' },
+      { name: 'רחוב הקניות Anexartisias — לימסול', lat: 34.6775, lng: 33.0448, cat: 'food' },
+      { name: 'My Mall Limassol — לימסול', lat: 34.6534, lng: 33.0033, cat: 'food' },
+      { name: 'קינג דיוויד (King David) — איה נאפה', lat: 34.9912, lng: 33.9965, cat: 'kosher' },
+      { name: 'ASADO Nice to Meat — כשר בלימסול', lat: 34.6738, lng: 33.0439, cat: 'kosher' },
+      { name: 'אלנבי כשר (Allenby Kosher) — לימסול', lat: 34.6805, lng: 33.0452, cat: 'kosher' },
+      { name: 'בית חב״ד ומכולת לימסול כשר', lat: 34.6860, lng: 33.0580, cat: 'kosher' },
+      { name: 'Mendel׳s — כשר בלרנקה', lat: 34.9145, lng: 33.6352, cat: 'kosher' },
+      { name: 'La Casa Kosher ובית חב״ד לרנקה', lat: 34.9128, lng: 33.6340, cat: 'kosher' }
+    ];
+
+    var currentMapCat = 'all';
+    var mMap = null;
+    var mMarkers = null;
+
+    function forceMapResize() {
+      if (!mMap || typeof L === 'undefined') return;
+      mMap.invalidateSize(true);
+      if (typeof requestAnimationFrame === 'function') {
+        requestAnimationFrame(function () {
+          if (mMap) mMap.invalidateSize(true);
+        });
+      }
+      setTimeout(function () { if (mMap) mMap.invalidateSize(true); }, 60);
+      setTimeout(function () { if (mMap) mMap.invalidateSize(true); }, 220);
+      setTimeout(function () { if (mMap) mMap.invalidateSize(true); }, 500);
+    }
+
+    function switchView(panelId, pillBtn) {
+      var pills = document.querySelectorAll('#main-pills .q-pill');
+      for (var i = 0; i < pills.length; i++) {
+        var isMatch = pills[i].getAttribute('data-target') === panelId;
+        pills[i].classList.toggle('active', isMatch);
+      }
+      if (pillBtn) pillBtn.classList.add('active');
+
+      var panels = document.querySelectorAll('.view-panel');
+      for (var j = 0; j < panels.length; j++) {
+        if (panels[j].id === panelId) {
+          panels[j].classList.remove('hidden-view');
+        } else {
+          panels[j].classList.add('hidden-view');
+        }
+      }
+
+      if (panelId === 'map-section') {
+        refreshMapNow();
+        forceMapResize();
+      }
+
+      trackEvent('cyprus-view-' + panelId, 'מעבר למסך קפריסין: ' + panelId);
+    }
+
+    function getFilteredMapSpots() {
+      if (currentMapCat === 'all') return mapSpots;
+      return mapSpots.filter(function (s) { return s.cat === currentMapCat; });
+    }
+
+    function renderQuickJumpPills() {
+      var quickListEl = document.getElementById('map-quick-list');
+      if (!quickListEl) return;
+      quickListEl.innerHTML = '';
+      var filtered = getFilteredMapSpots();
+      for (var k = 0; k < filtered.length; k++) {
+        (function (spot) {
+          var chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'map-spot-chip';
+          chip.textContent = '📍 ' + spot.name.split('—')[0].trim();
+          chip.onclick = function () {
+            focusPinOnExistingMap(spot.lat, spot.lng, spot.name);
+          };
+          quickListEl.appendChild(chip);
+        })(filtered[k]);
+      }
+    }
+
+    function paintAllPins() {
+      renderQuickJumpPills();
+      if (!mMap || !mMarkers || typeof L === 'undefined') return;
+      mMarkers.clearLayers();
+      var filtered = getFilteredMapSpots();
+      var bounds = [];
+      for (var i = 0; i < filtered.length; i++) {
+        (function (item) {
+          var icon = L.divIcon({
+            className: '',
+            html: '<div class="pin-dot"></div>',
+            iconSize: [26, 26],
+            iconAnchor: [13, 26],
+            popupAnchor: [0, -24]
+          });
+          var m = L.marker([item.lat, item.lng], { icon: icon });
+          m.bindPopup('<strong>' + item.name + '</strong>');
+          m.on('click', function () { m.openPopup(); });
+          mMarkers.addLayer(m);
+          bounds.push([item.lat, item.lng]);
+        })(filtered[i]);
+      }
+      if (bounds.length > 1) {
+        mMap.fitBounds(bounds, { padding: [28, 28], maxZoom: 11 });
+      }
+    }
+
+    function filterMapSpots(cat, btn) {
+      currentMapCat = cat;
+      var btns = document.querySelectorAll('#map-cat-filters .map-cat-btn');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle('active', btns[i].getAttribute('data-cat') === cat);
+      }
+      if (btn) btn.classList.add('active');
+      var statusEl = document.getElementById('map-label-status');
+      if (statusEl) {
+        statusEl.textContent = cat === 'all' ? 'מוצגות כל הנקודות המומלצות בקפריסין' : 'מוצגות נקודות מסוננות במפה';
+      }
+      paintAllPins();
+    }
+
+    function focusPinOnExistingMap(lat, lng, name) {
+      var statusEl = document.getElementById('map-label-status');
+      if (statusEl) statusEl.textContent = 'מיקום נבחר: ' + name;
+      if (mMap && typeof L !== 'undefined') {
+        forceMapResize();
+        mMap.flyTo([lat, lng], 14, { duration: 0.7 });
+        L.popup().setLatLng([lat, lng]).setContent('<strong>' + name + '</strong>').openOn(mMap);
+      }
+    }
+
+    function refreshMapNow() {
+      var mapBox = document.getElementById('cyprus-map');
+      if (!mapBox) return;
+
+      if (typeof L === 'undefined') {
+        if (!mapBox.dataset.fallbackRendered) {
+          mapBox.dataset.fallbackRendered = '1';
+          mapBox.style.overflowY = 'auto';
+          mapBox.style.padding = '12px';
+          mapBox.style.background = '#F3F8FC';
+          mapBox.innerHTML = '<div style="font-weight:800;margin-bottom:8px;">נקודות המפה בקפריסין:</div>' +
+            mapSpots.map(function (s) {
+              return '<div style="padding:6px 0;border-bottom:1px solid #E2E8EE;display:flex;justify-content:space-between;align-items:center;gap:8px;">' +
+                '<span>' + s.name + '</span>' +
+                '<a href="https://www.google.com/maps/search/?api=1&query=' + s.lat + ',' + s.lng + '" target="_blank" rel="noopener noreferrer" style="font-weight:700;color:#0F4C81;text-decoration:none;">מפה ↗</a>' +
+              '</div>';
+            }).join('');
+        }
+        return;
+      }
+
+      if (!mMap) {
+        mMap = L.map('cyprus-map', {
+          scrollWheelZoom: false,
+          zoomControl: true
+        }).setView([34.82, 33.42], 9);
+
+        var osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap',
+          maxZoom: 19
+        });
+        var esri = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+          attribution: '&copy; Esri & OpenStreetMap',
+          maxZoom: 19
+        });
+
+        var fallbackActivated = false;
+        osm.on('tileerror', function () {
+          if (!fallbackActivated && mMap) {
+            fallbackActivated = true;
+            esri.addTo(mMap);
+          }
+        });
+
+        osm.addTo(mMap);
+        mMarkers = L.layerGroup().addTo(mMap);
+        paintAllPins();
+      }
+
+      forceMapResize();
+    }
+
+    function openSpotInMapView(lat, lng, name) {
+      currentMapCat = 'all';
+      var btns = document.querySelectorAll('#map-cat-filters .map-cat-btn');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle('active', btns[i].getAttribute('data-cat') === 'all');
+      }
+      switchView('map-section');
+      refreshMapNow();
+      paintAllPins();
+      focusPinOnExistingMap(lat, lng, name);
+      setTimeout(function () {
+        focusPinOnExistingMap(lat, lng, name);
+      }, 240);
+      trackEvent('cyprus-spot-' + name, 'מעבר למפה מנקודה: ' + name);
+    }
+
+    window.addEventListener('resize', function () {
+      if (mMap) {
+        mMap.invalidateSize(true);
+      }
+    });
+
+    function copyLayaCoupon() {
+      var code = 'FLYSHR';
+      var statusEl = document.getElementById('laya-coupon-status');
+      var btnEl = document.getElementById('copy-laya-btn');
+      copyTextFallback(code);
+      if (btnEl) {
+        btnEl.textContent = 'הועתק ✓';
+        setTimeout(function () { btnEl.textContent = 'העתק קוד קופון'; }, 2200);
+      }
+      if (statusEl) {
+        statusEl.textContent = 'קוד הקופון FLYSHR הועתק — הדביקו אותו בהרשמה בלאיה!';
+      }
+      showToast('קוד הקופון FLYSHR הועתק!');
+      trackEvent('copy-laya-coupon-flyshr-cyprus', 'העתקת קוד קופון LAYA קפריסין: FLYSHR');
+    }
+
+    renderQuickJumpPills();
+  </script>
+</body>
+</html>
